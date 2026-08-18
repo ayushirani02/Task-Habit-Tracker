@@ -1,0 +1,288 @@
+/* =========================================
+   GLOBAL RESET
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+
+/* =========================================
+   DARK THEME
+========================================= */
+
+body.dark-theme {
+  background: #071a26 !important;
+  color: #ffffff !important;
+}
+
+
+/* =========================================
+   LIGHT THEME
+========================================= */
+
+body.light-theme {
+  background: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+body.light-theme .dashboard-layout {
+  background: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+body.light-theme .dashboard-content {
+  background: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+body.light-theme .sidebar {
+  background: #ffffff !important;
+  border-right: 1px solid #e2e8f0 !important;
+}
+
+body.light-theme .sidebar-logo {
+  color: #0f172a !important;
+}
+
+body.light-theme .sidebar-link {
+  color: #64748b !important;
+}
+
+body.light-theme .sidebar-link:hover {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+
+body.light-theme .sidebar-link.active {
+  background: #10b981 !important;
+  color: #ffffff !important;
+}
+
+
+/* =========================================
+   TOPBAR
+========================================= */
+
+body.light-theme .search-box {
+  background: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+body.light-theme .search-box input {
+  color: #0f172a !important;
+}
+
+body.light-theme .search-box input::placeholder {
+  color: #94a3b8 !important;
+}
+
+body.light-theme .notification-btn {
+  background: #ffffff !important;
+  color: #475569 !important;
+  border-color: #e2e8f0 !important;
+}
+
+
+/* =========================================
+   ALL MAIN CARDS
+========================================= */
+
+body.light-theme .stat-card,
+body.light-theme .dashboard-panel,
+body.light-theme .task-form-card,
+body.light-theme .tasks-panel,
+body.light-theme .calendar-card,
+body.light-theme .events-card,
+body.light-theme .calendar-form-card,
+body.light-theme .analytics-card,
+body.light-theme .analytics-stat-card,
+body.light-theme .habit-summary-card,
+body.light-theme .habit-form-card,
+body.light-theme .habits-panel,
+body.light-theme .settings-card {
+  background: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+
+/* =========================================
+   TASK ITEMS
+========================================= */
+
+body.light-theme .task-item {
+  background: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+}
+
+
+/* =========================================
+   HABIT ITEMS
+========================================= */
+
+body.light-theme .habit-card {
+  background: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+}
+
+body.light-theme .habit-emoji {
+  background: #ffffff !important;
+}
+
+
+/* =========================================
+   CALENDAR
+========================================= */
+
+body.light-theme .calendar-day {
+  background: #ffffff !important;
+  color: #334155 !important;
+  border-color: #e2e8f0 !important;
+}
+
+body.light-theme .calendar-day:hover {
+  background: #f1f5f9 !important;
+}
+
+body.light-theme .calendar-nav-btn {
+  background: #f1f5f9 !important;
+  color: #475569 !important;
+}
+
+
+/* =========================================
+   EVENTS
+========================================= */
+
+body.light-theme .event-item {
+  background: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+}
+
+
+/* =========================================
+   ANALYTICS
+========================================= */
+
+body.light-theme .chart-bar-container {
+  background: #e2e8f0 !important;
+}
+
+body.light-theme .progress-bar {
+  background: #e2e8f0 !important;
+}
+
+body.light-theme .summary-item {
+  background: #f8fafc !important;
+}
+
+
+/* =========================================
+   SETTINGS
+========================================= */
+
+body.light-theme .settings-option {
+  border-bottom-color: #e2e8f0 !important;
+}
+
+body.light-theme .settings-field input {
+  background: #f8fafc !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+body.light-theme .settings-field label {
+  color: #334155 !important;
+}
+
+body.light-theme .appearance-option {
+  background: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+
+/* =========================================
+   GENERAL TEXT
+========================================= */
+
+body.light-theme h1,
+body.light-theme h2,
+body.light-theme h3,
+body.light-theme h4 {
+  color: #0f172a !important;
+}
+
+body.light-theme p {
+  color: #64748b;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+body.light-theme input,
+body.light-theme textarea,
+body.light-theme select {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+body.light-theme input::placeholder,
+body.light-theme textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+
+/* =========================================
+   SMOOTH TRANSITION
+========================================= */
+
+body,
+.dashboard-layout,
+.dashboard-content,
+.sidebar,
+.stat-card,
+.dashboard-panel,
+.task-form-card,
+.tasks-panel,
+.task-item,
+.calendar-card,
+.events-card,
+.analytics-card,
+.analytics-stat-card,
+.habit-summary-card,
+.habit-form-card,
+.habits-panel,
+.habit-card,
+.settings-card {
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}

@@ -1,0 +1,214 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+
+  font-family: "Inter", sans-serif;
+
+  background: #071a26;
+
+  color: #ffffff;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #071a26;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1b4556;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #10b981;
+}
+
+/* =========================================
+   LIGHT THEME
+========================================= */
+
+body.light-theme {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+body.light-theme .dashboard-layout {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+body.light-theme .dashboard-content {
+  background: #f8fafc;
+}
+
+body.light-theme .sidebar {
+  background: #ffffff;
+  border-right-color: #e2e8f0;
+}
+
+body.light-theme .sidebar-logo {
+  color: #0f172a;
+}
+
+body.light-theme .sidebar-link {
+  color: #64748b;
+}
+
+body.light-theme .sidebar-link:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+body.light-theme .stat-card,
+body.light-theme .dashboard-panel,
+body.light-theme .task-form-card,
+body.light-theme .tasks-panel,
+body.light-theme .calendar-card,
+body.light-theme .events-card,
+body.light-theme .calendar-form-card,
+body.light-theme .analytics-card,
+body.light-theme .analytics-stat-card,
+body.light-theme .habit-summary-card,
+body.light-theme .habit-form-card,
+body.light-theme .habits-panel,
+body.light-theme .settings-card {
+  background: #ffffff;
+  border-color: #e2e8f0;
+}
+
+body.light-theme .search-box,
+body.light-theme .notification-btn {
+  background: #ffffff;
+  border-color: #e2e8f0;
+}
+
+body.light-theme .search-box input {
+  color: #0f172a;
+}
+
+body.light-theme .dashboard-welcome h1,
+body.light-theme .tasks-header h1,
+body.light-theme .calendar-header h1,
+body.light-theme .analytics-header h1,
+body.light-theme .habits-header h1,
+body.light-theme .settings-header h1 {
+  color: #0f172a;
+}
+
+body.light-theme .welcome-text,
+body.light-theme .tasks-header p,
+body.light-theme .calendar-header p,
+body.light-theme .analytics-header p,
+body.light-theme .habits-header p,
+body.light-theme .settings-header p {
+  color: #64748b;
+}
+
+body.light-theme .panel-header h2,
+body.light-theme .analytics-card-header h2,
+body.light-theme .settings-card-header h2,
+body.light-theme .habit-info h3,
+body.light-theme .event-info h3,
+body.light-theme .task-info h3 {
+  color: #0f172a;
+}
+
+body.light-theme .panel-header p,
+body.light-theme .analytics-card-header p,
+body.light-theme .settings-card-header p,
+body.light-theme .habit-meta span,
+body.light-theme .event-info p,
+body.light-theme .task-info p {
+  color: #64748b;
+}
+
+body.light-theme .task-card,
+body.light-theme .event-item,
+body.light-theme .habit-card,
+body.light-theme .summary-item {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+
+body.light-theme .task-field input,
+body.light-theme .task-field textarea,
+body.light-theme .task-field select,
+body.light-theme .calendar-field input,
+body.light-theme .habit-field input,
+body.light-theme .settings-field input {
+  background: #f8fafc;
+  color: #0f172a;
+  border-color: #e2e8f0;
+}
+
+body.light-theme .task-field label,
+body.light-theme .calendar-field label,
+body.light-theme .habit-field label,
+body.light-theme .settings-field label {
+  color: #334155;
+}
+
+body.light-theme .calendar-nav-btn,
+body.light-theme .appearance-option,
+body.light-theme .habit-emoji {
+  background: #f1f5f9;
+}
+
+body.light-theme .calendar-day {
+  color: #334155;
+  border-color: #e2e8f0;
+}
+
+body.light-theme .calendar-day:not(.empty):hover {
+  background: #f1f5f9;
+}
+
+body.light-theme .chart-bar-container,
+body.light-theme .progress-bar,
+body.light-theme .habit-progress-bar {
+  background: #e2e8f0;
+}
+
+body.light-theme .sidebar-bottom {
+  border-top-color: #e2e8f0;
+}
+
+body.light-theme .settings-option {
+  border-bottom-color: #e2e8f0;
+}
+
+body.light-theme .logout-card {
+  background: rgba(239, 68, 68, 0.04);
+}
